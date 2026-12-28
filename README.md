@@ -24,14 +24,16 @@ An agent that needs a chair, a tree or a whole street usually builds it from scr
 - under **500 faces**, one consistent style
 - **CC0**: no attribution, no license checks
 
-## What the library has
+## What the library has so far
+
+The library keeps growing, so these numbers will go up.
 
 | | |
 |---|---|
-| Assets | **2,534** GLB models |
-| Ready-made scenes | **30** (street, harbor, farm, park, living room, kitchen...) |
-| Families | **124** (chair, booth, boardwalk, wagon, fridge, tree...) |
-| Kits | **30** (diner, western, hospital, supermarket, garden...) |
+| Models | **4,810** ready-made GLB models (18,880 files counting color and size variants) |
+| Ready-made scenes | **199** (street, harbor, farm, park, living room, kitchen...) |
+| Families | **1,675** (chair, booth, boardwalk, wagon, fridge, tree...) |
+| Kits | **187** (diner, western, hospital, supermarket, garden...) |
 
 ## Scenes
 
