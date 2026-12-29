@@ -110,5 +110,4 @@ Set `POLY_SITE` to point at another asset host. Set `POLY_HOST` (default `127.0.
 ## License
 
 - **Assets:** CC0 1.0 (public domain). Free for any use, including commercial.
-- **Server code:** see [LICENSE](LICENSE). Free for personal, educational and non-commercial use, and for businesses under USD 250,000 annual revenue. Larger businesses need a commercial license.
-- Versions released before this change stay under MIT.
+- **Server code:** [MIT](LICENSE).
